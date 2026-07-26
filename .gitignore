@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.pnpm-store/
+out/
+dist/
+.env
+.env*.local
+*.tsbuildinfo
+*.log
+desktop.ini
